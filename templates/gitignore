@@ -1,0 +1,11 @@
+# Rename to .gitignore in the repo root.
+.env
+.env.local
+.env.*.local
+*.pem
+*credentials*.json
+*token*.json
+*.key
+.DS_Store
+__pycache__/
+node_modules/
